@@ -36,11 +36,16 @@ smart_live_session_backend/
    npm install
    ```
 
-2. Create a `.env` file in the project root:
+2. Create a `.env` file in the project root (it is gitignored, so each environment needs its own):
    ```env
    PORT=8080
    MONGO_URI=mongodb://localhost:27017/smart_live_session
    ```
+
+   | Variable    | Required | Description                                                                 |
+   | ----------- | -------- | --------------------------------------------------------------------------- |
+   | `PORT`      | no       | HTTP/WS port. Defaults to `8080`.                                           |
+   | `MONGO_URI` | yes      | MongoDB connection string. Local Mongo or an Atlas `mongodb+srv://` URI.    |
 
 3. Run the server:
    ```bash
